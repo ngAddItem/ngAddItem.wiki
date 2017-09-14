@@ -1,5 +1,5 @@
 use PascalCasing for class names and method names.
-    `public class ClientActivity
+    public class ClientActivity
     {
         public void ClearStatistics()
         {
@@ -9,4 +9,4 @@ use PascalCasing for class names and method names.
         {
             //...
         }
-    }`
+    }
