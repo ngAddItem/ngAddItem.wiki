@@ -1,12 +1,14 @@
 use PascalCasing for class names and method names.
-    public class ClientActivity
+```C#
+public class ClientActivity
+{
+    public void ClearStatistics()
     {
-        public void ClearStatistics()
-        {
-            //...
-        }
-        public void CalculateStatistics()
-        {
-            //...
-        }
+        //...
     }
+    public void CalculateStatistics()
+    {
+        //...
+    }
+}
+**Why**: consistent with the Microsoft's .NET Framework and easy to read.
